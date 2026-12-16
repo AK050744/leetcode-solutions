@@ -51,8 +51,8 @@ Output: [-1,-1]
 
 **Language:** Python  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 20.5 MB (beats 74.78%)  
-**Submitted:** 2026-12-16T14:15:42.776Z  
+**Memory:** 20.6 MB (beats 20.19%)  
+**Submitted:** 2026-12-16T14:15:48.547Z  
 
 ```py
 class Solution:
