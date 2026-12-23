@@ -55,9 +55,9 @@ The total sum is 4 + 6 + 6 + 4 = 20.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 100 ms (beats 27.65%)  
-**Memory:** 19.7 MB (beats 65.15%)  
-**Submitted:** 2026-12-23T06:05:11.137Z  
+**Runtime:** 89 ms (beats 44.32%)  
+**Memory:** 19.9 MB (beats 49.62%)  
+**Submitted:** 2026-12-23T06:05:24.415Z  
 
 ```py
 class Solution:
