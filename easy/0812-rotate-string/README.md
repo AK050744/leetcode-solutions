@@ -44,9 +44,9 @@ No sequence of rotations of `s` can produce `"abced"`. The characters appear in 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1 ms (beats 24.63%)  
-**Memory:** 19.3 MB (beats 21.77%)  
-**Submitted:** 2026-12-29T05:49:43.481Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.1 MB (beats 55.50%)  
+**Submitted:** 2026-12-29T05:49:49.587Z  
 
 ```py
 class Solution:
